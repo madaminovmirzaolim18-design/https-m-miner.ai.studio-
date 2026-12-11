@@ -1,0 +1,6 @@
+{
+  "name": "M-Miner",
+  "description": "Telegram Mini App crypto tap miner with SQLite persistence, tasks, referrals, wallet, and live Top 10 leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
